@@ -204,3 +204,14 @@ main *{hyphens:manual!important;-webkit-hyphens:manual!important}
 @media(min-width:981px){.music-player{min-height:460px}.player-current{position:static}.music-player .player-catalog{contain:size;display:flex;flex-direction:column}.music-player .track-list{flex:1 1 auto;min-height:0;max-height:none}}
 @media(min-width:981px){.music-player .player-current{display:flex;flex-direction:column;align-self:stretch}.music-player .player-controls{margin-top:auto;justify-content:center}.music-player .player-current .audio-status:empty{display:none}}
 @media(min-width:981px){.music-player .player-current{padding-bottom:24px}}
+
+/* Переключатель языка RU/EN */
+.i18n-pending body{visibility:hidden}
+.header{grid-template-columns:auto 1fr auto auto}
+.lang-switch{display:flex;align-items:center;gap:2px;justify-self:end}
+.lang-switch button{background:none;border:0;padding:8px 6px;font-size:12px;font-weight:600;letter-spacing:.1em;color:#8f96a0;cursor:pointer;transition:color .2s}
+.lang-switch button:hover{color:white}
+.lang-switch button[aria-pressed="true"]{color:white;cursor:default}
+.lang-switch button+button{position:relative;margin-left:9px}
+.lang-switch button+button::before{content:"";position:absolute;left:-6px;top:50%;width:1px;height:11px;background:#5d646d;transform:translateY(-50%)}
+@media(max-width:980px){.header{grid-template-columns:1fr auto auto}.lang-switch button{padding:12px 7px;font-size:13px}}

@@ -48,11 +48,11 @@
       const ownRequest = ++request;
       // Одновременно играет только один плеер на странице
       players.forEach(other => { if (other !== player) other.querySelector('.player-audio')?.pause(); });
-      status.textContent = audio.readyState < 2 ? 'Загрузка трека…' : '';
+      status.textContent = audio.readyState < 2 ? t('Загрузка трека…') : '';
       try { await audio.play(); if (ownRequest === request) status.textContent = ''; }
       catch (error) {
         if (ownRequest !== request || error.name === 'AbortError') return;
-        status.textContent = error.name === 'NotAllowedError' ? 'Нажмите ▶, чтобы слушать.' : 'Не удалось загрузить трек. Попробуйте ещё раз или выберите другой.';
+        status.textContent = error.name === 'NotAllowedError' ? t('Нажмите ▶, чтобы слушать.') : t('Не удалось загрузить трек. Попробуйте ещё раз или выберите другой.');
       }
     }
     function select(index) {
@@ -106,19 +106,19 @@
 
     const setPlaying = playing => {
       player.classList.toggle('is-playing', playing);
-      toggle.setAttribute('aria-label', playing ? 'Пауза' : 'Слушать');
+      toggle.setAttribute('aria-label', playing ? t('Пауза') : t('Слушать'));
     };
     audio.addEventListener('play', () => setPlaying(true));
     audio.addEventListener('pause', () => setPlaying(false));
     audio.addEventListener('ended', () => { setPlaying(false); move(1, false); });
     audio.addEventListener('playing', () => { status.textContent = ''; });
-    audio.addEventListener('waiting', () => { status.textContent = 'Загрузка трека…'; });
-    audio.addEventListener('error', () => { status.textContent = 'Аудио сейчас недоступно. Попробуйте ещё раз или выберите другой трек.'; });
+    audio.addEventListener('waiting', () => { status.textContent = t('Загрузка трека…'); });
+    audio.addEventListener('error', () => { status.textContent = t('Аудио сейчас недоступно. Попробуйте ещё раз или выберите другой трек.'); });
 
     filters.forEach(filter => filter.addEventListener('click', () => {
       filters.forEach(button => button.setAttribute('aria-pressed', String(button === filter)));
       buttons.forEach(button => { const row = button.closest('li'); row.hidden = filter.dataset.filter !== 'all' && row.dataset.role !== filter.dataset.filter; });
-      player.querySelector('.track-count').textContent = 'Треков: ' + visibleIndexes().length;
+      player.querySelector('.track-count').textContent = t('Треков: ') + visibleIndexes().length;
     }));
     markCurrent();
   });
