@@ -17,8 +17,8 @@
   };
   const players = [...document.querySelectorAll('.music-player')];
 
-  // Плеер: каждый .music-player работает сам по себе, data-owner — чьё портфолио.
-  // <audio> скрыт, управление — свои кнопки и полоса перемотки.
+  // Плеер: каждый .music-player работает сам по себе, data-owner - чьё портфолио.
+  // <audio> скрыт, управление - свои кнопки и полоса перемотки.
   players.forEach(player => {
     const audio = player.querySelector('.player-audio');
     if (!audio) return;
@@ -61,7 +61,7 @@
       audio.pause();
       audio.src = button.dataset.src;
       player.querySelector('.now-playing').textContent = button.querySelector('strong').textContent;
-      player.querySelector('.now-credit').textContent = button.querySelector('small').textContent + ' — ' + owner;
+      player.querySelector('.now-credit').textContent = button.querySelector('small').textContent + ' - ' + owner;
       timeTotal.textContent = button.querySelector('.track-duration').textContent.replace(/^0(?=\d:)/, '');
       timeCurrent.textContent = '0:00';
       setProgress(0);
@@ -82,7 +82,7 @@
     }
     toggle.addEventListener('click', () => { audio.paused ? play() : audio.pause(); });
     player.querySelector('.previous-track').addEventListener('click', () => {
-      // Как в обычных плеерах: если трек уже играет больше 3 секунд — в начало
+      // Как в обычных плеерах: если трек уже играет больше 3 секунд - в начало
       if (audio.currentTime > 3) { audio.currentTime = 0; return; }
       move(-1);
     });
