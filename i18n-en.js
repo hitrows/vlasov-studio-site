@@ -384,6 +384,18 @@ window.I18N_EN = {
     "12kc3mr": "Working with Daria",
     "14tzxq9": "Let's discuss your music",
     "1ygwzne": "Send a demo and tell us what kind of help you need: recording or mixing. The studio manager will work out the project details with Daria.",
-    "1k93m8n": "Hello! I'd like to discuss a project with Daria Vlasova. Link to the demo:"
+    "1k93m8n": "Hello! I'd like to discuss a project with Daria Vlasova. Link to the demo:",
+    "1lxdbiw": "Personal Data Processing Policy — Vlasov Sound Studio",
+    "wydr7b": "Consent to Personal Data Processing — Vlasov Sound Studio",
+    "1yiifax": "Text of the consent to personal data processing for clients of Vlasov Sound Studio.",
+    "j7wbiz": "Policy",
+    "pstbb4": "Consent",
+    "8mzahx": "Documents",
+    "15pnsez": "Personal Data Processing Policy",
+    "1212lnk": "Consent to Personal Data Processing",
+    "fteb0l": "This document is provided in Russian, which is the legally binding version.",
+    "pbffnb": "Version of 29 November 2026",
+    "b4k1ep": "Sole proprietor (IP) Aleksandr Sergeevich Vlasov · INN 636706323120 · OGRNIP 324632700148900",
+    "1mvxmq0": "The information and prices on this website are for reference only and do not constitute a public offer (Article 437 of the Civil Code of the Russian Federation)."
   }
 };
