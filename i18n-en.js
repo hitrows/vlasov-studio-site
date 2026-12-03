@@ -44,7 +44,7 @@ window.I18N_EN = {
 
     // --- Главная: первый экран
     "1gtjwku": "Vlasov Studio - recording, mixing, mastering and concert sound",
-    "1r0q7cw": "Alexander and Daria Vlasov. Mixing 40\u00a0000 ₽, mastering from 7\u00a0000 ₽, recording in Samara 2\u00a0500 ₽/hour. We work on releases and concert videos.",
+    "1tcy90": "Alexander and Daria Vlasov. Mixing 40\u00a0000 ₽, mastering from 7\u00a0000 ₽, recording in Samara 3\u00a0000 ₽/hour. We work on releases and concert videos.",
     "tchf7r": "Hello! I'd like to discuss a project. What I need:",
     "1rwj0e8": "Vlasov Music Studio",
     "149oca1": "Recording, mixing and mastering",
@@ -55,7 +55,11 @@ window.I18N_EN = {
     "15j47t9": "Mastering",
     "l9qtoz": "from 7\u00a0000 ₽",
     "kb767c": "Recording",
-    "zwscuo": "2\u00a0500 ₽/hour",
+    "zwn3gc": "3\u00a0000 ₽/hour",
+    "krs8qu": "Recording in Moscow",
+    "16w5hgf": "Vocals and instruments. Studio rental is paid separately.",
+    "jkptox": "from 3\u00a0500 ₽/hour",
+    "1oscpjb": "Hello! I'd like to book a recording session in Moscow. What we're recording: Preferred date:",
     "ydm0dv": "Alexander and Daria Vlasov at the console in the studio",
 
     // --- Портфолио и плеер
